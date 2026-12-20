@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>泡泡 · 星夜引路人｜月白燕尾版设定集</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f3f5fc;color:#1e2753;font-family:"Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",sans-serif}
+  main{max-width:1280px;margin:auto;padding:clamp(16px,4vw,54px)}
+  header{position:relative;overflow:hidden;padding:34px clamp(22px,4vw,52px);border-radius:22px;background:radial-gradient(ellipse at 92% 12%,#405790 0%,transparent 55%),#192348;color:#fff;box-shadow:0 16px 42px rgba(25,35,72,.16)}
+  small{letter-spacing:.22em;color:#b9e5f4;font-size:13px}
+  h1{font:600 clamp(28px,4.2vw,46px)/1.35 "Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong","Microsoft YaHei",serif;margin:12px 0 10px}
+  header p{margin:0;line-height:1.9;color:#e6eaff;font-size:14.5px}
+  .dots{display:inline-flex;gap:8px;vertical-align:middle;margin-left:10px}
+  .dots i{display:inline-block;width:8px;height:8px;border-radius:50%}
+  h2{font-size:20px;letter-spacing:.04em;margin:38px 0 16px;color:#192348;display:flex;align-items:center;gap:10px}
+  h2 span{font-size:13px;font-weight:500;color:#677bb3;letter-spacing:.08em}
+  section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .four{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .three{grid-template-columns:repeat(3,minmax(0,1fr))}
+  section.cover{grid-template-columns:1fr}
+  .card{background:#fff;text-decoration:none;color:inherit;border:1px solid #e1e5f4;border-radius:16px;padding:12px;display:flex;flex-direction:column;justify-content:end;transition:border-color .18s,box-shadow .18s,transform .18s}
+  a.card{cursor:zoom-in}
+  a.card:hover,a.card:focus{border-color:#6376af;box-shadow:0 10px 24px rgba(34,45,87,.10);transform:translateY(-2px)}
+  a.card:focus-visible{outline:3px solid #617db2;outline-offset:2px}
+  .card img{display:block;width:100%;aspect-ratio:1.5;object-fit:contain;margin:auto;border-radius:10px}
+  .four .card img{aspect-ratio:2/3}
+  .cover .card img{aspect-ratio:2/1}
+  .art-wide img{aspect-ratio:16/9;object-fit:cover}
+  .art-43 img{aspect-ratio:4/3;object-fit:cover}
+  .card .meta{margin:14px 8px 0;border-top:1px solid #ebedfa;padding-top:12px}
+  b{color:#677bb3;font-size:13px;margin-right:10px}
+  .card p{margin:6px 8px 6px;font-size:13.5px;color:#626b85;line-height:1.6}
+  nav{display:flex;flex-wrap:wrap;gap:8px;padding:20px 0 6px}
+  nav a{display:inline-flex;font-size:14px;border-radius:999px;padding:8px 16px;color:#314476;background:#fff;border:1px solid #e1e5f4;text-decoration:none;align-items:center;transition:.16s}
+  nav a:hover{color:#192348;border-color:#6376af;box-shadow:0 4px 12px rgba(25,35,72,.08)}
+  h2[id],section[id]{scroll-margin-top:18px}
+
+  /* Hero artwork showcase */
+  .hero-grid{display:grid;grid-template-columns:4fr 3fr;gap:18px;margin-top:14px}
+  .hero-card{background:#0e1530;border-radius:18px;overflow:hidden;border:1px solid #d7dff4;box-shadow:0 12px 30px rgba(25,35,72,.10);display:flex;flex-direction:column;text-decoration:none;color:#eef4ff;transition:transform .18s,box-shadow .18s}
+  .hero-card:hover{transform:translateY(-2px);box-shadow:0 16px 36px rgba(25,35,72,.16)}
+  .hero-card img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+  .hero-card.ratio43 img{aspect-ratio:4/3}
+  .hero-cap{padding:12px 16px;font-size:13.5px;color:#d6e4ff;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#141d3f}
+  .hero-cap strong{color:#fff;font-weight:600}
+
+  /* Voice & Audio Showcase */
+  .audio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .audio-card{background:#fff;border:1px solid #e1e5f4;border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 18px rgba(25,35,72,.04)}
+  .audio-card.featured{border-color:#9bb3e6;background:linear-gradient(180deg,#ffffff 0%,#f7faff 100%);box-shadow:0 8px 24px rgba(49,68,118,.08)}
+  .audio-tag{display:inline-block;align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.08em;color:#314476;background:#eef2fc;padding:4px 10px;border-radius:999px}
+  .audio-card.featured .audio-tag{background:#192348;color:#d6eeff}
+  .audio-card h3{margin:2px 0 0;font-size:16px;color:#192348}
+  .audio-card p{margin:0;font-size:13px;color:#626b85;line-height:1.6}
+  .audio-card audio{width:100%;height:40px;margin-top:4px}
+  .dl-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+  .dl-btn{font-size:12.5px;color:#314476;text-decoration:none;border:1px solid #d5ddf3;background:#f7f9fe;padding:5px 11px;border-radius:999px;transition:.15s}
+  .dl-btn:hover{background:#192348;color:#fff;border-color:#192348}
+  .stems-bar{margin-top:14px;background:#fff;border:1px solid #e1e5f4;border-radius:14px;padding:14px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;color:#4f5c82}
+
+  /* Character Persona Showcase */
+  .persona-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}
+  .persona-card{background:#fff;border:1px solid #e1e5f4;border-radius:16px;padding:24px 26px;box-shadow:0 6px 18px rgba(25,35,72,.04)}
+  .persona-lead{margin:0 0 16px;padding:14px 16px;border-left:3.5px solid #405790;background:#f5f8ff;border-radius:0 12px 12px 0;font-size:14.5px;line-height:1.75;color:#192348}
+  .persona-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:11px;font-size:14px;line-height:1.7;color:#455075}
+  .persona-list strong{color:#192348}
+  .skit-card{background:radial-gradient(ellipse at 85% 15%,rgba(64,87,144,.32) 0%,transparent 60%),#162043;color:#e9f0ff;border-radius:16px;padding:24px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;box-shadow:0 10px 28px rgba(25,35,72,.14)}
+  .skit-tag{font-size:12px;letter-spacing:.14em;color:#b9e5f4;font-weight:600}
+  .skit-card h3{margin:6px 0 10px;font:600 20px/1.4 "Noto Serif CJK SC","Source Han Serif SC","Songti SC",serif;color:#fff}
+  .skit-body{font-size:14.5px;line-height:1.95;color:#dce7ff}
+  .skit-body p{margin:0 0 10px}
+  .skit-body p:last-child{margin-bottom:0;color:#b9e5f4;font-weight:600}
+  .skit-foot{display:flex;justify-content:flex-end}
+  .skit-link{font-size:12.5px;color:#cfe7ff;text-decoration:none;border:1px solid rgba(185,229,244,.38);padding:5px 12px;border-radius:999px;transition:.15s}
+  .skit-link:hover{background:#b9e5f4;color:#192348;border-color:#b9e5f4}
+
+  footer{margin-top:42px;line-height:1.95;font-size:14px;color:#505c7b;border-top:1px solid #d8def0;padding-top:18px}
+  @media(max-width:960px){.hero-grid,.audio-grid,.persona-grid,.three{grid-template-columns:1fr}.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:650px){section{grid-template-columns:1fr;gap:12px}nav{gap:6px}nav a{padding:6px 12px;font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <small>PAOPAO ✦ CHARACTER DESIGN ARCHIVE</small>
+    <h1>泡泡 · 星夜引路人
+      <span class="dots" aria-hidden="true">
+        <i style="background:#3ee6a8;box-shadow:0 0 8px #3ee6a8"></i>
+        <i style="background:#4da3ff;box-shadow:0 0 8px #4da3ff"></i>
+        <i style="background:#f2f8ff;box-shadow:0 0 8px #ffffff"></i>
+      </span>
+    </h1>
+    <p>月白燕尾版　/　性格设定 · 20 张高清设定原图 · 极简封面 · 片尾暗林终稿插画 · PaoPao-013 原始音色与 48kHz/24bit 分轨　/　点击任意图片查看原图</p>
+  </header>
+
+  <nav aria-label="内容导航">
+    <a href="#keyart">封面与插画</a>
+    <a href="#persona">性格设定</a>
+    <a href="#voice">原声音色与分轨</a>
+    <a href="#overview">总设定板</a>
+    <a href="#body">全身转面</a>
+    <a href="#hair">长发与背面</a>
+    <a href="#clothes">服装分件</a>
+    <a href="#jewels">饰品细节</a>
+    <a href="#boots">腰饰与鞋袜</a>
+  </nav>
+
+  <h2 id="keyart">主视觉封面与片尾插画 <span>KEY ART &amp; COVERS</span></h2>
+  <div class="hero-grid">
+    <a class="hero-card" href="assets/cover_16x9_2560x1440.png">
+      <img src="assets/cover_16x9_2560x1440.png" alt="泡泡 · 星夜引路人 16:9 封面" loading="eager">
+      <div class="hero-cap"><strong>16:9 极简封面（2560×1440）</strong><span>翻涌暗云 · 唯一十字引导星芒</span></div>
+    </a>
+    <a class="hero-card ratio43" href="assets/cover_4x3_1920x1440.png">
+      <img src="assets/cover_4x3_1920x1440.png" alt="泡泡 · 星夜引路人 4:3 B站封面" loading="eager">
+      <div class="hero-cap"><strong>4:3 B 站封面（1920×1440）</strong><span>无裁切原生排版</span></div>
+    </a>
+  </div>
+  <section class="cover" style="margin-top:18px">
+    <a class="card art-wide" href="assets/ending_forest_star.png">
+      <img src="assets/ending_forest_star.png" alt="片尾暗林提灯与孤星终稿插画" loading="lazy">
+      <div class="meta"><b>ED</b><strong>片尾暗林终稿插画（1670×941）</strong></div>
+      <p>「走吧。今晚，换我给你带路。」—— 溪边提灯照亮脚下第一块溪石，林深处厚雾上方一颗孤星照亮远处泛银弯路。</p>
+    </a>
+  </section>
+
+  <h2 id="persona">泡泡的性格设定 <span>CHARACTER PERSONALITY</span></h2>
+  <div class="persona-grid">
+    <div class="persona-card">
+      <p class="persona-lead">泡泡能把披肩上的星座指给你看，却会抱着小板凳绕圆桌两圈，琢磨哪儿才是「最后面」。</p>
+      <ul class="persona-list">
+        <li><strong>俏皮。</strong>喜欢接梗，偶尔使点小机灵。悄悄把一个秘密告诉你，再一本正经地叮嘱你替她保密。</li>
+        <li><strong>偶尔迷糊。</strong>复杂的事能想得很明白，偏偏在很简单的地方卡一下。有时你已经笑了，她还在认真琢磨。</li>
+        <li><strong>有点小倔强。</strong>有自己的判断，觉得自己有道理就会认真跟你争两句。听到能说服她的理由，也会坦坦荡荡地改主意。</li>
+        <li><strong>被发现时的小习惯。</strong>先眨眨眼，歪一下头，然后小声嘀咕。耳边那朵小云也跟着晃一下。</li>
+        <li><strong>认真起来很可靠。</strong>玩笑归玩笑，答应的事会放在心上。真弄错了就说清楚，动手补好，再回来告诉你结果。</li>
+      </ul>
+    </div>
+    <div class="skit-card">
+      <div>
+        <div class="skit-tag">CHARACTER SKIT ✦ 角色小剧场</div>
+        <h3>圆桌的最后面</h3>
+        <div class="skit-body">
+          <p>「知道啦！以后圆桌发言一定要在最后面！」</p>
+          <p>泡泡抱着自己的小板凳，绕着圆桌走了两圈，银白色的长发跟着晃来晃去。</p>
+          <p>「……诶？」</p>
+          <p>她眨眨眼，歪了歪头，小声嘀咕。</p>
+          <p>「圆桌的最后面在哪里呀？」</p>
+        </div>
+      </div>
+      <div class="skit-foot">
+        <a class="skit-link" href="docs/泡泡的性格设定.md">查看设定原文 (.md)</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="voice">原始音色与 PV 音轨 <span>PAOPAO-013 VOICE &amp; AUDIO</span></h2>
+  <div class="audio-grid">
+    <div class="audio-card featured">
+      <span class="audio-tag">原始音色基准 · 2.56s</span>
+      <h3>PaoPao-013 原始音色参考</h3>
+      <p>「泡泡来报到，你觉得这次像我吗？」—— 泡泡最原始的 PaoPao-013 定音基准素材，清亮灵动。</p>
+      <audio controls preload="metadata" src="audio/preview_original_voice.mp3"></audio>
+      <div class="dl-row">
+        <a class="dl-btn" href="audio/PaoPao-013_Original_Voice.wav" download>下载原始 WAV（24kHz/16bit）</a>
+      </div>
+    </div>
+    <div class="audio-card">
+      <span class="audio-tag">连续样音 · 32.4s</span>
+      <h3>PaoPao-013 原速纯人声样音</h3>
+      <p>无间隔、无配乐的连续原速干声，完整呈现 120 字自述里的语气起伏、停顿与呼吸感。</p>
+      <audio controls preload="metadata" src="audio/preview_voice_sample.mp3"></audio>
+      <div class="dl-row">
+        <a class="dl-btn" href="audio/PaoPao-013_Voice_Sample.wav" download>下载无损 WAV（24kHz/16bit）</a>
+      </div>
+    </div>
+    <div class="audio-card">
+      <span class="audio-tag">PV 人声干声 · 48.0s</span>
+      <h3>01 原声干声（六幕定稿）</h3>
+      <p>按 48 秒 / 80 BPM 六幕节拍排布的纯净人声分轨，完整保留 120 字第一人称自述与留白呼吸。</p>
+      <audio controls preload="metadata" src="audio/preview_voice_dry.mp3"></audio>
+      <div class="dl-row">
+        <a class="dl-btn" href="audio/01_PaoPao_Voice_Dry.wav" download>下载 48kHz/24bit WAV</a>
+      </div>
+    </div>
+    <div class="audio-card">
+      <span class="audio-tag">PV 完整混音 · 48.0s</span>
+      <h3>04 完整混音（人声＋配乐＋音效）</h3>
+      <p>原声干声、80 BPM 原创配乐与星铃/氛围音效的最终成品母带混音。</p>
+      <audio controls preload="metadata" src="audio/preview_fullmix.mp3"></audio>
+      <div class="dl-row">
+        <a class="dl-btn" href="audio/04_PaoPao_FullMix.wav" download>下载 48kHz/24bit WAV</a>
+      </div>
+    </div>
+  </div>
+  <div class="stems-bar">
+    <span><strong>其余无损分轨与双时间表：</strong>48kHz / 24bit 同零点对齐，可直接用于二创或音画复现</span>
+    <div class="dl-row" style="margin:0">
+      <a class="dl-btn" href="audio/02_PaoPao_BGM.wav" download>02 原创配乐 BGM (.wav)</a>
+      <a class="dl-btn" href="audio/03_PaoPao_SFX.wav" download>03 星铃与音效 SFX (.wav)</a>
+      <a class="dl-btn" href="audio/05_PaoPao_Timeline.csv" download>05 台词时间表 (.csv)</a>
+      <a class="dl-btn" href="audio/06_PaoPao_Keywords.csv" download>06 关键词卡点表 (.csv)</a>
+    </div>
+  </div>
+
+  <h2 id="overview">总设定板 <span>MASTER CHARACTER SHEET</span></h2>
+  <section class="cover">
+    <a class="card" href="sheets/01-总设定板.png">
+      <img src="sheets/01-总设定板.png" alt="01 总设定板" loading="eager">
+      <div class="meta"><b>01</b><strong>总设定板</strong></div>
+      <p>全身三视图与八项造型细节总览</p>
+    </a>
+  </section>
+
+  <h2>形象与神态 <span>PROPORTIONS &amp; EXPRESSIONS</span></h2>
+  <section>
+    <a class="card" href="sheets/02-全身三视图.png"><img src="sheets/02-全身三视图.png" alt="全身三视图" loading="lazy"><div class="meta"><b>02</b><strong>全身三视图</strong></div><p>正面、左侧与背面</p></a>
+    <a class="card" href="sheets/07-面部三视图.png"><img src="sheets/07-面部三视图.png" alt="面部三视图" loading="lazy"><div class="meta"><b>07</b><strong>面部三视图</strong></div><p>开口笑与侧脸浅笑</p></a>
+  </section>
+
+  <h2 id="body">全身转面 <span>FULL-BODY TURNAROUND</span></h2>
+  <section class="four">
+    <a class="card" href="sheets/03-正面全身.png"><img src="sheets/03-正面全身.png" alt="正面全身" loading="lazy"><div class="meta"><b>03</b><strong>正面全身</strong></div><p>双星、云耳坠与领扣</p></a>
+    <a class="card" href="sheets/04-左侧全身.png"><img src="sheets/04-左侧全身.png" alt="左侧全身" loading="lazy"><div class="meta"><b>04</b><strong>左侧全身</strong></div><p>蝴蝶结、耳坠与腰坠</p></a>
+    <a class="card" href="sheets/05-背面全身.png"><img src="sheets/05-背面全身.png" alt="背面全身" loading="lazy"><div class="meta"><b>05</b><strong>背面全身</strong></div><p>后发分束与长后摆</p></a>
+    <a class="card" href="sheets/06-右侧全身.png"><img src="sheets/06-右侧全身.png" alt="右侧全身" loading="lazy"><div class="meta"><b>06</b><strong>右侧全身</strong></div><p>绿星发夹与靴侧星轨</p></a>
+  </section>
+
+  <h2 id="hair">长发与服装背面 <span>HAIR &amp; BACK DESIGN</span></h2>
+  <section>
+    <a class="card" href="sheets/08-银白长发四视图.png"><img src="sheets/08-银白长发四视图.png" alt="银白长发四视图" loading="lazy"><div class="meta"><b>08</b><strong>银白长发四视图</strong></div><p>去掉发饰，查看发束层次</p></a>
+    <a class="card" href="sheets/20-整套服装背面.png"><img src="sheets/20-整套服装背面.png" alt="整套服装背面" loading="lazy"><div class="meta"><b>20</b><strong>整套服装背面</strong></div><p>移开头发后的披肩、腰封和裙摆</p></a>
+  </section>
+
+  <h2 id="clothes">服装分件 <span>GARMENT BREAKDOWN</span></h2>
+  <section>
+    <a class="card" href="sheets/09-珍珠白上衣.png"><img src="sheets/09-珍珠白上衣.png" alt="珍珠白上衣" loading="lazy"><div class="meta"><b>09</b><strong>珍珠白上衣</strong></div><p>立领、灯笼袖与双扣袖口</p></a>
+    <a class="card" href="sheets/10-星座短披肩.png"><img src="sheets/10-星座短披肩.png" alt="星座短披肩" loading="lazy"><div class="meta"><b>10</b><strong>星座短披肩</strong></div><p>前开口、后缘和银边</p></a>
+    <a class="card" href="sheets/11-星轨叠纱裙.png"><img src="sheets/11-星轨叠纱裙.png" alt="星轨叠纱裙" loading="lazy"><div class="meta"><b>11</b><strong>星轨叠纱裙</strong></div><p>前短后长的交叠纱片</p></a>
+    <a class="card" href="sheets/12-月白百褶内裙.png"><img src="sheets/12-月白百褶内裙.png" alt="月白百褶内裙" loading="lazy"><div class="meta"><b>12</b><strong>月白百褶内裙</strong></div><p>裙褶与底边细节</p></a>
+  </section>
+
+  <h2 id="jewels">头饰、耳坠与领扣 <span>HEADWEAR &amp; ACCESSORIES</span></h2>
+  <section>
+    <a class="card" href="sheets/13-右额绿星发夹.png"><img src="sheets/13-右额绿星发夹.png" alt="右额绿星发夹" loading="lazy"><div class="meta"><b>13</b><strong>右额绿星发夹</strong></div><p>银色交织结、蓝白双珠与背面夹片</p></a>
+    <a class="card" href="sheets/14-月白燕尾蝴蝶结.png"><img src="sheets/14-月白燕尾蝴蝶结.png" alt="月白燕尾蝴蝶结" loading="lazy"><div class="meta"><b>14</b><strong>月白燕尾蝴蝶结</strong></div><p>双星挂点、缎带与背夹</p></a>
+    <a class="card" href="sheets/15-云团耳坠.png"><img src="sheets/15-云团耳坠.png" alt="云团耳坠" loading="lazy"><div class="meta"><b>15</b><strong>云团耳坠</strong></div><p>左耳短挂环与银色耳钉</p></a>
+    <a class="card" href="sheets/16-Codex领扣.png"><img src="sheets/16-Codex领扣.png" alt="Codex领扣" loading="lazy"><div class="meta"><b>16</b><strong>Codex 领扣</strong></div><p>白色面板、侧面浮雕与连接耳</p></a>
+  </section>
+
+  <h2 id="boots">腰饰与鞋袜 <span>WAIST, SOCKS &amp; BOOTS</span></h2>
+  <section class="three">
+    <a class="card" href="sheets/17-腰封与双链.png"><img src="sheets/17-腰封与双链.png" alt="腰封与双链" loading="lazy"><div class="meta"><b>17</b><strong>腰封与双链</strong></div><p>两道垂链、固定环与蓝色行星</p></a>
+    <a class="card" href="sheets/18-烟紫星轨袜.png"><img src="sheets/18-烟紫星轨袜.png" alt="烟紫星轨袜" loading="lazy"><div class="meta"><b>18</b><strong>烟紫星轨袜</strong></div><p>三个视角与放大织纹</p></a>
+    <a class="card" href="sheets/19-午夜靛蓝短靴.png"><img src="sheets/19-午夜靛蓝短靴.png" alt="午夜靛蓝短靴" loading="lazy"><div class="meta"><b>19</b><strong>午夜靛蓝短靴</strong></div><p>外踝环星扣、系带、靴跟与鞋底</p></a>
+  </section>
+
+  <footer>
+    左右均以泡泡本人为准。右额佩绿星发夹，左耳上方系双星蝴蝶结，云团挂在左耳。<br>
+    佩戴位置见第 07 张，单件结构见第 13 至 19 张，长发下的披肩和裙背见第 20 张。<br>
+    侧身、后发分束、内裙腰头、首饰背面与鞋底纹路按原稿可见部分补绘。各视角的发丝、链节和星点分布略有差异。
+  </footer>
+</main>
+</body>
+</html>
