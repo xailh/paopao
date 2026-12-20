@@ -96,13 +96,3 @@
 | 20 | [整套服装背面](sheets/20-整套服装背面.png) | 移开头发后的披肩、腰封和裙摆 |
 
 > 佩戴规范：左右均以泡泡本人为准——右额佩绿星发夹，左耳上方系双星蝴蝶结，云团耳坠挂在左耳。
-
----
-
-## 开启在线画册（GitHub Pages）
-
-推送仓库后，进入仓库页 **Settings → Pages → Build and deployment**：
-- **Source** 选择 `Deploy from a branch`
-- **Branch** 选择 `main` / `/ (root)` 并保存
-
-等待 1–2 分钟后即可通过 `https://<你的用户名>.github.io/<仓库名>/` 直接在线浏览全部高清原图并试听原声音色。
