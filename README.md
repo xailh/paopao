@@ -14,10 +14,10 @@
 | 目录 / 文件 | 内容说明 |
 | --- | --- |
 | [`index.html`](index.html) | 在线高清画册＋性格设定＋原声音色试听页（开启 GitHub Pages 即可直接访问） |
-| [`docs/泡泡的性格设定.md`](docs/泡泡的性格设定.md) | 泡泡的人物性格设定与「小剧场 · 圆桌的最后面」 |
+| [泡泡的性格设定.md`](docs/泡泡的性格设定.md) | 泡泡的人物性格设定与「小剧场 · 圆桌的最后面」 |
 | [`assets/`](assets/) | `16:9`（2560×1440）封面、`4:3`（1920×1440）B 站封面、片尾暗林终稿插画 |
 | [`sheets/`](sheets/) | `01`–`20` 全套 20 张纯白底无损高清设定原图（PNG） |
-| [`audio/`](audio/) | `PaoPao-013` 原始音色基准、原速样音、PV 干声 / 配乐 / 音效 / 完整混音（48kHz/24bit WAV）及双时间表 |
+|  `PaoPao-013` 原始音色基准
 
 ---
 
@@ -56,15 +56,6 @@
 | 文件 | 规格 | 说明 |
 | --- | --- | --- |
 | [`PaoPao-013_Original_Voice.wav`](audio/PaoPao-013_Original_Voice.wav) | 24kHz / 16bit / 2.56s | **PaoPao-013 原始音色基准**（「泡泡来报到，你觉得这次像我吗？」） |
-| [`PaoPao-013_Voice_Sample.wav`](audio/PaoPao-013_Voice_Sample.wav) | 24kHz / 16bit / 32.4s | **PaoPao-013 原速纯人声样音**（连续无间隔，完整呈现 120 字语气与呼吸） |
-| [`01_PaoPao_Voice_Dry.wav`](audio/01_PaoPao_Voice_Dry.wav) | 48kHz / 24bit / 48.0s | PV 六幕定稿原声干声（120 字第一人称自述） |
-| [`02_PaoPao_BGM.wav`](audio/02_PaoPao_BGM.wav) | 48kHz / 24bit / 48.0s | 80 BPM 原创配乐分轨 |
-| [`03_PaoPao_SFX.wav`](audio/03_PaoPao_SFX.wav) | 48kHz / 24bit / 48.0s | 星铃与氛围音效分轨 |
-| [`04_PaoPao_FullMix.wav`](audio/04_PaoPao_FullMix.wav) | 48kHz / 24bit / 48.0s | PV 完整混音母带（人声＋配乐＋音效） |
-| [`05_PaoPao_Timeline.csv`](audio/05_PaoPao_Timeline.csv) | CSV | 六幕台词起止时间表 |
-| [`06_PaoPao_Keywords.csv`](audio/06_PaoPao_Keywords.csv) | CSV | 关键画面卡点起音表 |
-
-> 开启 GitHub Pages 后，访问首页即可直接在线播放 `PaoPao-013` 原声音色样音、原声干声与 PV 完整混音（已附网页兼容的 192kbps MP3 试听流）。
 
 ---
 
